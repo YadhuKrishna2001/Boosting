@@ -1,0 +1,3 @@
+# Boosting
+Boosting is a class of ensemble modeling algorithms where we build a strong model from several weak models. In boosting all the classifiers are present in series. First, a single model is trained on the actual training data.
+Boosting is an ensemble learning technique designed to improve the accuracy of predictive models by combining multiple weak learners into a single strong learner. Weak learners are models that perform slightly better than random guessing. Boosting works iteratively, where each new model focuses on correcting the errors of its predecessor, thereby enhancing overall performance.
